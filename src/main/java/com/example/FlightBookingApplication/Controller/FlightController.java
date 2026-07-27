@@ -21,7 +21,7 @@ public class FlightController {
     @RequestMapping(value = "/flightsearchresult",method = RequestMethod.POST)
     public String getFlightResult(@RequestParam("source") String source, @RequestParam("destination") String destination, Model model){
         List<Flight> listOfFlight = flightService.getAllFlightsFromSourceToDestination(source, destination);
-        model.addAttribute("listofsearchedflightes",listOfFlight);
+        model.addAttribute("listOfSearchedFlights",listOfFlight);
         return "success";
     }
 
